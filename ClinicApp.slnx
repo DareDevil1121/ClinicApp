@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClinicApp.UI/ClinicApp.UI.csproj" Id="c66a69ab-a24a-4099-937f-7bd1df888487" />
+  <Project Path="ClinicApp/ClinicApp.csproj" />
+</Solution>
